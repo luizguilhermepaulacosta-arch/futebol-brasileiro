@@ -1,0 +1,124 @@
+<!DOCTYPE html><html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Futebol Brasileiro</title>  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(180deg, #0b6623, #022d13);
+      color: white;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      text-align: center;
+      padding: 30px;
+      background-color: #064420;
+      animation: fadeIn 2s ease;
+    }
+
+    nav {
+      text-align: center;
+      background: #022d13;
+      padding: 10px;
+      position: sticky;
+      top: 0;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: yellow;
+    }
+
+    section {
+      padding: 30px;
+      animation: slideUp 1s ease;
+    }
+
+    .card {
+      background: #14532d;
+      padding: 20px;
+      border-radius: 15px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 10px black;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    img {
+      width: 100%;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #022d13;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0}
+      to {opacity: 1}
+    }
+
+    @keyframes slideUp {
+      from {transform: translateY(50px); opacity: 0}
+      to {transform: translateY(0); opacity: 1}
+    }
+  </style></head>
+<body><header>
+  <h1>⚽ Futebol Brasileiro</h1>
+  <p>História, títulos e grandes jogadores</p>
+</header><nav>
+  <a href="#historia">História</a>
+  <a href="#titulos">Títulos</a>
+  <a href="#regras">Regras</a>
+  <a href="#jogadores">Jogadores</a>
+</nav><section id="historia">
+  <div class="card">
+    <h2>História do Futebol Brasileiro</h2>
+    <p>O futebol chegou ao Brasil no final do século XIX e rapidamente se tornou paixão nacional. O país revelou grandes talentos e construiu uma das histórias mais vitoriosas do esporte mundial.</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/9/98/Brazil_1970.JPG">
+  </div>
+</section><section id="titulos">
+  <div class="card">
+    <h2>Títulos do Brasil</h2>
+    <ul>
+      <li>🏆 5 Copas do Mundo (1958, 1962, 1970, 1994, 2002)</li>
+      <li>🏆 Copa América</li>
+      <li>🏆 Copa das Confederações</li>
+    </ul>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Brazil_national_football_team_celebrating.jpg">
+  </div>
+</section><section id="regras">
+  <div class="card">
+    <h2>Regras do Futebol</h2>
+    <ul>
+      <li>11 jogadores por time</li>
+      <li>Jogo dura 90 minutos</li>
+      <li>Não pode usar as mãos (exceto goleiro)</li>
+      <li>Vence quem fizer mais gols</li>
+    </ul>
+  </div>
+</section><section id="jogadores">
+  <div class="card">
+    <h2>Grandes Jogadores Brasileiros</h2>
+    <p>Pelé, Ronaldo, Ronaldinho Gaúcho, Neymar são alguns dos maiores jogadores da história do futebol.</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Pele_by_John_Mathew_Smith.jpg">
+  </div>
+</section><footer>
+  <p>Trabalho escolar - Luiz Guilherme - 2026</p>
+</footer></body>
+</html>
